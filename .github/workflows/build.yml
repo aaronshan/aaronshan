@@ -38,9 +38,9 @@ jobs:
         token: ${{ secrets.GITHUB_TOKEN }}
     
     - name: Set up Python
-      uses: actions/setup-python@v2
+      uses: actions/setup-python@v6
       with:
-        python-version: 3.8
+        python-version: '3.11'
     - uses: actions/cache@v3
       name: Configure pip caching
       with:
